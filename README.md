@@ -1,5 +1,5 @@
 # Eamin-Sufian
-# Hey there! I'm Eamin Sufian 👋
+# Hey there! I'm Eamin Sufian 
 
 ### Agricultural Economics Undergraduate | Research Enthusiast | Business & Innovation | Leadership
 
